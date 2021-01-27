@@ -21,10 +21,6 @@
 
 - **Data Params**
   
-  `order`:["oldest", "recent", "most_upvote"]. 오래된 순 / 최근 순/ 추천수 순
-
-  `official`:["false", "true"]. 비공개 / 공개 
-
   `category`: ChoiceField (문제 카테고리)
 
   `language`: ChoiceField (사용한 언어 / )
