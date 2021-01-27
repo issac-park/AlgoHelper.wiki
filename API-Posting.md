@@ -19,9 +19,9 @@
   `None`
 
 
-- **Data Params**
-  `ref_site`: ChoiceField
-  `ref_problem`: String - 가령 백준이면 www.acmicpc.net/{ref_problem}/ 해서 response가 404가 아닐 시 OK
+- **Data Params**  
+  `ref_site`: ChoiceField  
+  `ref_problem`: String - 가령 백준이면 www.acmicpc.net/{ref_problem}/ 해서 response가 404가 아닐 시 OK  
   `category`: ChoiceField (문제 카테고리)
 
   `language`: ChoiceField (사용한 언어 / )
