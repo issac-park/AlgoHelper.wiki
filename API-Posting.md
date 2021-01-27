@@ -93,7 +93,7 @@ filter 기능을 위해 필요.
   - Code: 200
 
     Content:
-    ```
+```
 { 
   id: 글 id
   ref_site: Foreign_key 레퍼런스하는 사이트 ref_problem_number: Foreign_key 레퍼런스하는 문제
@@ -116,7 +116,7 @@ filter 기능을 위해 필요.
     reply 1: {... }, 
   ]
 }
-    ``` 
+``` 
 - **Error Response**
 - **Sample Call**:
 - **Notes**: 
