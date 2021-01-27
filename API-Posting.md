@@ -20,7 +20,8 @@
 
 
 - **Data Params**
-  
+  `ref_site`: ChoiceField
+  `ref_problem`: String - 가령 백준이면 www.acmicpc.net/{ref_problem}/ 해서 response가 404가 아닐 시 OK
   `category`: ChoiceField (문제 카테고리)
 
   `language`: ChoiceField (사용한 언어 / )
@@ -42,7 +43,8 @@
 ```    
 { 
   id: 글 id
-  ref_site: Foreign_key 레퍼런스하는 사이트 ref_problem_number: Foreign_key 레퍼런스하는 문제
+  ref_site: Foreign_key 레퍼런스하는 사이트 
+  ref_problem_number: Foreign_key 레퍼런스하는 문제
   writer: Foreign_key { User... },
   category:
   language: 
