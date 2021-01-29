@@ -1,14 +1,18 @@
 # API Posting
+> [GET /main/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#read-main-page) : 메인 페이지  
+
 > [POST /postings/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#create-posting) : 글쓰기    
-> [GET /postings/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#create-posting) : 글읽기  
-> [GET /postings/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#create-posting) : 메인 페이지  
+> [PUT /postings/{posting_id}/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#update-posting) : 글 수정    
+> [DELETE /postings/{posting_id}/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#delete-posting) : 글 삭제    
+> [GET /postings/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#read-posting) : 전체 글 목록  
+> [GET /postings/{posting_id}/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#read-posting) : 글 읽기  
 
 > [GET /categories/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#read-main) : 카테고리(스택, 큐, ,...) 페이지  -카테고리들의 모음   
 > [GET /categories/{category_id}/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#read-main) : 카테고리(스택, 큐, ,...) 개별 페이지  
 
 > [GET /categories/{category_id}/tutorial/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#read-tutorial) : 튜토리얼 페이지 리스트    
-> [GET /categories/{category_id}/tutorial/backgrounds/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#read-tutorial-one) : 튜토리얼 페이지 읽기  
-> [GET /categories/{category_id}/tutorial/problems/{problem_id}/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#read-tutorial-one) : 튜토리얼 페이지 읽기  
+> [GET /categories/{category_id}/tutorial/backgrounds/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#read-tutorial-one) : 튜토리얼 배경지식 부분 읽기  
+> [GET /categories/{category_id}/tutorial/problems/{problem_id}/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#read-tutorial-one) : 튜토리얼 문제 읽기  
 
 > [GET /categories/{category_id}/problems/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#read-tutorial-one) : 튜토리얼 페이지 읽기  
 > [GET /categories/{category_id}/problems/{problem_id}/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-Posting#read-tutorial-one) : 튜토리얼 페이지 읽기
@@ -68,6 +72,57 @@
   }
   created_at: DateTime
   updated_at: DateTime
+}
+``` 
+- **Error Response**
+- **Sample Call**:
+- **Notes**: 
+
+
+## update posting
+글 읽기
+- **URL**  
+
+  /postings/{posting_id}/
+
+- **Method**  
+
+  `PUT`
+
+- URL Params
+
+- **Data Params**
+  
+  `background`  
+  `main_content`  
+  `references`  
+
+- **Success Response**:
+  - Code: 200
+
+    Content:
+```
+{ 
+  id: 글 id
+  ref_site: Foreign_key 레퍼런스하는 사이트 ref_problem_number: Foreign_key 레퍼런스하는 문제
+  writer: Foreign_key { User... },
+  category:
+  language: 
+  tags:
+  content: {
+    title: String
+    background: String
+    main_content: String
+    references: String
+  }
+  created_at: DateTime
+  updated_at: DateTime
+  views: Integer
+  upvotes: Integer
+  downvotes: Integer
+  replies: [
+    reply 1: {... }, 
+  ]
 }
 ``` 
 - **Error Response**
