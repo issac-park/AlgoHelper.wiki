@@ -46,8 +46,6 @@
 
   `language`: ChoiceField (사용한 언어 / )
 
-  `tags`: 기타 태그
-
   `content_title`: String (글 제목)
   
   `content_background`: String (문제 배경지식, Nullable)
@@ -68,7 +66,6 @@
   writer: Foreign_key { User... },
   category:
   language: 
-  tags:
   content: {
     title: String
     background: String
@@ -113,7 +110,6 @@
   writer: Foreign_key { User... },
   category:
   language: 
-  tags:
   content: {
     title: String
     background: String
@@ -152,7 +148,7 @@ filter 기능을 위해 필요.
 
   `query` - 이름으로 글감 검색할 때 사용.
 
-  `cursor`, `pageSize` - scroll 기능 혹은 pagination 사용할 때? 있어야 할지 잘 모르겠음. 
+  **`cursor`, `pageSize`** - scroll 기능 혹은 pagination 사용할 때? 있어야 할지 잘 모르겠음. 
 
 - **Data Params**
   
@@ -169,7 +165,6 @@ filter 기능을 위해 필요.
   writer: Foreign_key { User... },
   category:
   language: 
-  tags:
   content: {
     title: String
     background: String
