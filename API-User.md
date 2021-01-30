@@ -14,6 +14,48 @@
 ## sign in
 
 ## read my profile
+- **URL**  
+
+  /users/me/
+
+- **Method**  
+
+  `GET`
+
+- URL Params
+  
+  `None`
+
+
+- **Data Params**  
+  `None`
+ 
+- **Success Response**:
+  - Code: 200
+
+    Content:
+```    
+{ 
+  id: 글 id
+  ref_site: Foreign_key 레퍼런스하는 사이트 
+  ref_problem_number: Foreign_key 레퍼런스하는 문제
+  writer: Foreign_key { User... },
+  category:
+  language: 
+  tags:
+  content: {
+    title: String
+    background: String
+    main_content: String
+    references: String
+  }
+  created_at: DateTime
+  updated_at: DateTime
+}
+``` 
+- **Error Response**
+- **Sample Call**:
+- **Notes**: 
 
 
 ## read user profile
