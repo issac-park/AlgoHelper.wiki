@@ -85,7 +85,7 @@
 
 
 ## update posting
-글 읽기
+글 수정
 - **URL**  
 
   /postings/{posting_id}/
