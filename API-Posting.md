@@ -19,6 +19,11 @@
 
 ---
 
+## read main page
+메인 페이지 보기
+
+---
+
 ## create posting
 글쓰기
 - **URL**  
