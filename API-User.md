@@ -10,8 +10,93 @@
 > [POST /users/{user_id}/guestbook/](https://github.com/pullup-dip-burpee/AlgoHelper/wiki/API-User#write-in-guestbook) 방명록에 글 남기기  
 
 ## sign up
+- **URL**  
+
+  /users/
+
+- **Method**  
+
+  `POST`
+
+- URL Params
+  
+  `None`
+
+
+- **Data Params**  
+  `googleid=[string] access_token=[string] nickname=[string]`
+ 
+- **Success Response**:
+  - Code: 201 CREATED
+
+    Content:
+    ```    
+    { 
+      "user": {
+        "id": User id,
+        "nickname": [string] nickname,
+        "description": [string] User description
+        "created_at": [string(datetime)],
+      }
+      "access_token": [string]
+    }
+    ``` 
+
+- **Error Response**
+
+  - invalid google token  
+    Code: 400 BAD REQUEST
+  - duplicate nickname  
+    Code: 400 BAD REQUEST
+  - already signed up  
+    Code: 400 BAD REQUEST  
+    Content: 
+    ```
+    {
+      "message": "User already signed up"
+    }
+    ```
+- **Sample Call**:
+- **Notes**: 
+
 
 ## sign in
+- **URL**  
+
+  /users/signin/
+
+- **Method**  
+
+  `PUT`
+
+- URL Params
+  
+  `None`
+
+
+- **Data Params**  
+  `googleid=[string] access_token=[string]`
+ 
+- **Success Response**:
+  - Code: 200 OK
+
+    Content:
+    ```
+    {
+      "user": {
+        "id":
+        "nickname":
+        "description":
+        "created_at":
+      }
+      "access_token": 
+    }
+    ```
+
+- **Error Response**
+- **Sample Call**:
+- **Notes**: 
+
 
 ## read my profile
 - **URL**  
@@ -31,28 +116,14 @@
   `None`
  
 - **Success Response**:
-  - Code: 200
+  - Code: 200 OK
 
     Content:
-```    
-{ 
-  id: 글 id
-  ref_site: Foreign_key 레퍼런스하는 사이트 
-  ref_problem_number: Foreign_key 레퍼런스하는 문제
-  writer: Foreign_key { User... },
-  category:
-  language: 
-  tags:
-  content: {
-    title: String
-    background: String
-    main_content: String
-    references: String
-  }
-  created_at: DateTime
-  updated_at: DateTime
-}
-``` 
+    ```
+    {
+
+    }
+    ```
 - **Error Response**
 - **Sample Call**:
 - **Notes**: 
